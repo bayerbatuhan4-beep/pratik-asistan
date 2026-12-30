@@ -1,19 +1,44 @@
-﻿# Pratik Asistan
+# PratikAsistan
 
-Günlük işlemleri, hesaplamaları ve hızlı araçları tek bir sade arayüzde toplayan pratik web uygulaması.
+A lightweight, responsive personal productivity web app built with vanilla JavaScript. It brings daily tasks, habits, annual goals and quick decision tools together in one interface.
 
-## Canlı Yayın Linkleri
-- **Cloudflare Workers (Birincil):** https://pratik-asistan.bayerbatuhan4.workers.dev/
-- **Vercel (Yedek):** https://pratik-asistan.vercel.app/
+## Explore
 
-## Özellikler
-- **Hızlı ve Hafif Arayüz:** Harici ağır kütüphanelere ihtiyaç duymadan saf HTML, CSS ve JavaScript ile anında açılır.
-- **Kesintisiz Erişim:** Cloudflare Workers altyapısı sayesinde hem mobil veride hem de tüm Wi-Fi ağlarında yüksek hızda çalışır.
-- **Responsive Tasarım:** Masaüstü ve mobil cihazlarla tam uyumludur.
+- Daily tasks, monthly habits and annual goals
+- Quick food and entertainment decision tools
+- Gift suggestions and a gamified points interface
+- Light/dark theme and accent customization stored locally
 
-## Teknolojiler
-- HTML5 / CSS3 / Vanilla JavaScript
-- Cloudflare Workers (Static Assets)
+## Architecture
 
-## Geliştirici
-- **Batuhan Bayer** — [GitHub](https://github.com/bayerbatuhan4-beep)
+| File | Responsibility |
+| --- | --- |
+| `index.html` | Single-page interface |
+| `css/style.css` | Responsive styles and themes |
+| `js/planner.js` | Planning tools |
+| `js/decision.js` | Decision tools |
+| `js/data.js` | Application data |
+| `js/app.js` | Interface and theme state |
+
+## Run locally
+
+Open `index.html` in a browser, or serve the repository folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then open http://localhost:8000. No API key or backend is required by the checked-in static app.
+
+## Deployment links
+
+The project previously listed these deployments; their live availability has not been independently verified in this documentation update.
+
+- [Cloudflare Workers](https://pratik-asistan.bayerbatuhan4.workers.dev/)
+- [Vercel](https://pratik-asistan.vercel.app/)
+
+## Scope
+
+Personal learning project. Reward and discount UI elements are demonstrations, not confirmed commercial offers.
+
+Built with HTML5, CSS3, vanilla JavaScript and Cloudflare Static Assets.
